@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moma — Paisagens, Cultura e Potencialidades</title>
+    <meta
+      name="description"
+      content="Blogue editorial sobre as paisagens, a cultura e as potencialidades do Distrito de Moma, na província de Nampula, Moçambique."
+    />
+    <meta property="og:title" content="Moma — Paisagens, Cultura e Potencialidades" />
+    <meta
+      property="og:description"
+      content="Descubra as paisagens, a cultura e as oportunidades do Distrito de Moma, na província de Nampula, Moçambique."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fontes Google: Playfair Display (títulos serif), Poppins (corpo) e Dancing Script (logótipo manuscrito) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles/style.css">
+
+   
+  </head>
+  <body>
+    <!-- Formas curvas suaves laterais em tons de azul -->
+    <div class="bg-waves" aria-hidden="true">
+      <div class="bg-wave bg-wave--left-top"></div>
+      <div class="bg-wave bg-wave--right-top"></div>
+      <div class="bg-wave bg-wave--left-bottom"></div>
+      <div class="bg-wave bg-wave--right-bottom"></div>
+    </div>
+
+    <div class="page-wrap">
+      <!-- SECÇÃO 2 — HERO SUPERIOR (TÍTULO E SUBTÍTULO CENTRADOS) -->
+      <section class="top-hero" id="topo-hero">
+        <h1 class="top-hero__title">Descubra o Distrito de Moma</h1>
+        <p class="top-hero__subtitle">
+          Paisagens, cultura e oportunidades<br />
+          no coração da província de Nampula.
+        </p>
+      </section>
+
+      <!-- MOLDURA PRINCIPAL QUE CONTÉM O SITE -->
+      <main class="site-frame" id="app-root">
+        <!-- O conteúdo da página inicial ou da página de artigo é renderizado dinamicamente aqui -->
+      </main>
+    </div>
+
+    <!-- JANELA MODAL PARA SUBSCRIÇÃO, CONTACTO E PRIVACIDADE -->
+    <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-card">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Fechar janela">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <script src="./scripts/script.js"></script>
+  </body>
+</html>
