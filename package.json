@@ -1,0 +1,16 @@
+{
+  "name": "distrito-de-moma",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Blogue editorial sobre as paisagens, a cultura e as potencialidades do Distrito de Moma, na província de Nampula, Moçambique.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check distrito-de-moma/scripts/script.js",
+    "lint": "node --check server.js && node --check distrito-de-moma/scripts/script.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
